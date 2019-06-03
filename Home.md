@@ -1,1 +1,1 @@
-Welcome to Sela's backend wiki! Here, you will find all the information you need to understand the purpose of the backend system, gain insight into the conceptual and technical components of the backend system, and contribute to the development thereof. Enjoy!
+Welcome to Sela's backend Wiki! Here, you will find all the information you need to understand the purpose of the backend system, gain insight into the conceptual and technical components of the backend system, and contribute to the development thereof. Enjoy!
